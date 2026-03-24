@@ -272,8 +272,9 @@ const App: React.FC = () => {
       case 'preferences':
         return 'bg-[#212121]';
       case 'campaigns':
+        return 'bg-[#F5F6F8]';
       case 'referral':
-        return 'bg-[#212121]';
+        return 'bg-[#FFF9E6]';
       case 'pix_transfer':
         return 'bg-[#F5F5F5]';
       case 'vehicle_loading':
