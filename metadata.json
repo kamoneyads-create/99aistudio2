@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Remix: 99 PWA IPHONE X EM TESTE",
+  "description": "Aplicativo para motoristas da 99 com dashboard, navegação e reconhecimento facial.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
