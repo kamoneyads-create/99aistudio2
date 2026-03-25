@@ -21,7 +21,7 @@ const RideDetailsPage: React.FC<RideDetailsPageProps> = ({ rideData, onClose, on
       animate={{ x: 0 }}
       exit={{ x: '100%' }}
       transition={{ type: 'spring', damping: 30, stiffness: 300 }}
-      className="absolute inset-0 z-[200] bg-[#F8F9FA] flex flex-col font-sans"
+      className="absolute top-0 left-0 w-full h-full z-[200] bg-[#F8F9FA] flex flex-col font-sans"
     >
       {/* Header */}
       <div className="bg-[#F8F9FA] px-3 pt-16 pb-3 flex items-center border-b border-gray-100">

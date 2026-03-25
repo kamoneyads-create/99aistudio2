@@ -81,10 +81,23 @@ const ChatPage: React.FC<ChatPageProps> = ({ passengerName, onClose }) => {
   return (
     <motion.div 
       initial={{ x: '100%' }}
-      animate={{ x: '4px' }}
+      animate={{ x: 0 }}
       exit={{ x: '100%' }}
-      transition={{ type: 'spring', damping: 30, stiffness: 300 }}
-      className="absolute top-0 bottom-0 right-0 left-0 z-[250] bg-white flex flex-col font-sans overflow-x-hidden border-l border-gray-100 shadow-2xl"
+      transition={{ type: 'tween', duration: 0.3 }}
+      style={{ 
+        position: 'absolute',
+        top: 0,
+        left: 0,
+        width: '100%',
+        height: '100%',
+        zIndex: 9999,
+        backgroundColor: 'white',
+        display: 'flex',
+        flexDirection: 'column',
+        margin: 0,
+        padding: 0,
+        overflow: 'hidden'
+      }}
     >
       {/* Header */}
       <div className="px-4 pt-16 pb-3 flex items-center justify-between border-b border-gray-100 bg-white z-10">

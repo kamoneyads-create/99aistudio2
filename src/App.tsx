@@ -274,7 +274,7 @@ const App: React.FC = () => {
       case 'campaigns':
         return 'bg-[#F5F6F8]';
       case 'referral':
-        return 'bg-[#FFF9E6]';
+        return isSkeletonActive ? 'bg-white' : 'bg-[#FFF9E6]';
       case 'pix_transfer':
         return 'bg-[#F5F5F5]';
       case 'vehicle_loading':
@@ -573,7 +573,11 @@ const App: React.FC = () => {
               key="page-referral" 
               className="absolute inset-0 z-[2000]"
             >
-              <SkeletonWrapper type="generic" skip={visitedPages['referral']}>
+              <SkeletonWrapper 
+                type="generic" 
+                skip={visitedPages['referral']}
+                onLoadingChange={setIsSkeletonActive}
+              >
                 <ReferralPage 
                   city={profile.city}
                   onBack={() => {
@@ -588,7 +592,7 @@ const App: React.FC = () => {
           {currentPage === 'navigation' && acceptedRide && (
             <div 
               key="page-navigation" 
-              className="absolute inset-0 z-[3000]"
+              className="absolute top-0 left-0 w-full h-full z-[3000]"
             >
               <NavigationPage 
                 rideData={acceptedRide}
